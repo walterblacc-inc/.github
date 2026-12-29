@@ -14,10 +14,14 @@ We set up the cloud base your team builds on: a multi-account AWS organization, 
 
 ### Who it's for
 
-Startups heading into SOC 2, landing a first enterprise customer, just raising a round, or with a growing team still in one AWS account.
+Startups heading into SOC 2, landing a first enterprise customer, just raising a round, or with 15+ engineers still in one AWS account.
 
-### Start with an assessment
+### How we work
 
-A paid AWS + GitHub assessment, including cost findings, shows where you stand and what to fix first.
+1. **Assessment:** a paid review of your AWS and GitHub setup, including cost findings, that shows where you stand and what to fix first
+2. **Foundation build:** the 30-day, fixed-price build above
+3. **Monthly management (optional):** we run your AWS and GitHub organizations so your engineers stay on product
+
+**[Book an assessment →](https://walterblacc.com/#contact)**
 
 🌐 [walterblacc.com](https://walterblacc.com) · 💼 [LinkedIn](https://www.linkedin.com/company/walterblacc) · ✉️ [hello@walterblacc.com](mailto:hello@walterblacc.com)
